@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Portfolio Website Teat</title>
+</head>
+<body>
+​
+<h1>Howard Chan</h1>
+<p>Introduction to Creative Computing – Portfolio of p5.js sketches</p>
+​
+  
+  <section>
+    <h2>Week 1</h2>
+        <p><a href=""></a> </p>
+​
+  </section>  
+  
+  <section>
+    <h2>Week 2</h2>
+    <p><a href=""></a> – </p>
+  </section>
+  
+  <section>
+    <h2>Week 3</h2>
+    <p><a href=""></a> – </p>
+  </section>
+  
+  <section>
+    <h2>Week 4</h2>
+    <p><a href=""></a> - </p>
+  </section>
+  
+  <section>
+    <h2>Week 5</h2>
+        <p><a href="https://editor.p5js.org/hch01/sketches/Rz-           1rvtGR">Colour Observation - In Class Sketch</a>           – Observing the colours around me at that time.     </p>
+  </section>
+  
+  <p><a href="https://editor.p5js.org/hch01/sketches/w4GUL28X9">Living Line V1 </a> - My first attempt at Living Line which did not work. 
+  
+      <p><a href="https://editor.p5js.org/hch01/sketches/w4GUL28X9">Living Line V2 </a> - Living Line which works more but is still bugged. WIP </p>
+​
+​
+</body>
+</html>
